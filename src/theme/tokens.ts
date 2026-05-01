@@ -1,0 +1,58 @@
+/**
+ * Design System V3 reference tokens (from design-system-v3.md).
+ * Use in theme + stories; CSS variable names match the spec where applicable.
+ */
+export const tokens = {
+  colors: {
+    primary500: '#5959eb',
+    primary400: '#4545bf',
+    primary300: '#3131aa',
+    text100: '#1a1a1a',
+    text400: '#383838',
+    text500: '#424242',
+    text600: '#6d6d6d',
+    text700: '#828282',
+    text800: '#989898',
+    textLight100: '#888888',
+    textLight300: '#b4b4b4',
+    textLight600: '#ebebeb',
+    textLight900: '#fcfcfc',
+    bgLight900: '#ffffff',
+    stroke600: '#c2c2c2',
+    stroke700: '#d4d4d4',
+    stroke800: '#e6e6e6',
+    stroke900: '#f8f8f8',
+    grayA300: '#424242',
+    semRed400: '#c03221',
+    semRed600: '#f7786f',
+    neutralB50: '#797b7f',
+    neutralB60: '#919499',
+    neutralB96: '#f5f5f5',
+    blueB98: '#f2f3fa',
+    navBg: '#27277d',
+    stateHover: '#f2f2fe',
+    statePressed: '#e5e5fd',
+    stateSelected: '#dedefd',
+    stateErrorBg: '#fbd8d5',
+    stateWarningBg: '#fef4da',
+    stateInfoBg: '#d4ebfa',
+    focusRing: 'rgba(89,89,235,0.3)',
+  },
+  elevation: {
+    medium: '0px 4px 16px rgba(23,24,25,0.2)',
+  },
+  radius: {
+    sm: 4,
+    ml: 8,
+    progress: 10,
+    pill: 100,
+  },
+  spacingPx: {
+    '2': 2,
+    '4': 4,
+    '8': 8,
+    '12': 12,
+    '16': 16,
+    '20': 20,
+  },
+} as const;
